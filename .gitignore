@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.workbuddy/
+
+# 运行时数据（保留目录）
+server/data/*.json
+server/data/*.jsonl
+server/.mock/
+backups/

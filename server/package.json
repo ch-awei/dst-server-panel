@@ -1,0 +1,23 @@
+{
+  "name": "@dst/server",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "RUNTIME_MODE=mock PORT=3001 node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.1",
+    "ini": "^4.1.3",
+    "jsonwebtoken": "^9.0.2",
+    "luaparse": "^0.3.1",
+    "multer": "^2.4.0",
+    "tar-stream": "^3.1.7",
+    "unzipper": "^0.12.3"
+  }
+}

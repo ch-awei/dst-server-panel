@@ -1,0 +1,23 @@
+[Unit]
+Description=DST Server Web Panel
+Documentation=https://github.com/
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__APP_DIR__
+ExecStart=__NODE__ __APP_DIR__/server/src/index.js
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=PATH=__PATH__
+Restart=always
+RestartSec=3
+# 关键：只结束 node 自身，tmux 里的游戏服（同 cgroup）不会被一起杀掉
+KillMode=process
+TimeoutStopSec=10
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
